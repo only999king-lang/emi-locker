@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">EMI Device Manager</string>
+    <string name="device_admin_desc">Manages device EMI compliance and security policies with customer consent.</string>
+</resources>
