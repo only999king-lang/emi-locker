@@ -96,7 +96,7 @@ class LockActivity : AppCompatActivity() {
         }
 
         val info = TextView(this).apply {
-            text = "\nPending Due: ₹$due\nPlease pay your EMI to unlock this device immediately.\n"
+            text = "\nPending Due: ₹$due\nPay via UPI: 9064335701@ybl or visit Mobile Shop.\n"
             textSize = 16f
             setTextColor(Color.WHITE)
             gravity = Gravity.CENTER
@@ -135,7 +135,7 @@ class LockActivity : AppCompatActivity() {
             .setTitle("Shop Admin Escape")
             .setView(input)
             .setPositiveButton("Unlock & Remove") { _, _ ->
-                if (input.text.toString() == "1234") {
+                if (input.text.toString() == "7412") {
                     val prefs = getSharedPreferences("EMI_PREFS", Context.MODE_PRIVATE)
                     prefs.edit().putBoolean("isLocked", false).apply()
                     val dpm = getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
